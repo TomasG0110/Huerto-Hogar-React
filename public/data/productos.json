@@ -1,0 +1,92 @@
+[
+  {
+    "codigo": "F001",
+    "nombre": "Manzanas Orgánicas",
+    "categoria": "Frutas",
+    "precio": 2990,
+    "origen": "Curicó",
+    "stock": 150,
+    "img": "/assets/img/Manza_fuji.jpg"
+  },
+  {
+    "codigo": "F002",
+    "nombre": "Plátanos",
+    "categoria": "Frutas",
+    "precio": 1990,
+    "origen": "Importado",
+    "stock": 200,
+    "img": "/assets/img/platano.webp"
+  },
+  {
+    "codigo": "F003",
+    "nombre": "Naranjas",
+    "categoria": "Frutas",
+    "precio": 2490,
+    "origen": "Quillota",
+    "stock": 180,
+    "img": "/assets/img/naranja.webp"
+  },
+  {
+    "codigo": "V001",
+    "nombre": "Lechuga Hidropónica",
+    "categoria": "Verduras",
+    "precio": 1490,
+    "origen": "Lampa",
+    "stock": 100,
+    "img": "/assets/img/lechuga-hidroponica.jpeg"
+  },
+  {
+    "codigo": "V002",
+    "nombre": "Tomates Orgánicos",
+    "categoria": "Verduras",
+    "precio": 2990,
+    "origen": "Limache",
+    "stock": 120,
+    "img": "/assets/img/Tomates.webp"
+  },
+  {
+    "codigo": "V003",
+    "nombre": "Zanahorias",
+    "categoria": "Verduras",
+    "precio": 1290,
+    "origen": "Colina",
+    "stock": 160,
+    "img": "/assets/img/zanahoria.webp"
+  },
+  {
+    "codigo": "L001",
+    "nombre": "Leche Orgánica",
+    "categoria": "Lácteos",
+    "precio": 3490,
+    "origen": "Osorno",
+    "stock": 80,
+    "img": "/assets/img/leche_entera.webp"
+  },
+  {
+    "codigo": "L002",
+    "nombre": "Yogur Natural",
+    "categoria": "Lácteos",
+    "precio": 1990,
+    "origen": "Los Lagos",
+    "stock": 90,
+    "img": "/assets/img/yogurt.webp"
+  },
+  {
+    "codigo": "P001",
+    "nombre": "Miel Orgánica",
+    "categoria": "Productos Orgánicos",
+    "precio": 5990,
+    "origen": "Curacaví",
+    "stock": 50,
+    "img": "/assets/img/miel_de_ulmo.webp"
+  },
+  {
+    "codigo": "P002",
+    "nombre": "Mermelada Natural",
+    "categoria": "Productos Orgánicos",
+    "precio": 3990,
+    "origen": "San José de Maipo",
+    "stock": 60,
+    "img": "/assets/img/mermelada.webp"
+  }
+]
